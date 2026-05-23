@@ -1,4 +1,4 @@
-@@ -1,20 +1,42 @@
+
 # GoComics Scraper V2
 
 Local GoComics archive downloader and EPUB/CBZ creator.
